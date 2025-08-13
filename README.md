@@ -30,7 +30,7 @@
 
 ✨ Features
 
-## 🌍 Animated orbits – Each planet moves along its own orbit
+🌍 Animated orbits – Each planet moves along its own orbit
 
 📱 Responsive design – Optimized for all devices
 
